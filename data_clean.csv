@@ -1,0 +1,134 @@
+label,text
+spam,"Colissimo : votre colis n'a pas pu être livré. Reprogrammez la livraison et réglez 1,99 EUR ici : http://colis-suivi-fr.example/reprog"
+spam,AMELI : votre carte Vitale expire bientôt. Mettez à jour vos informations pour continuer à être remboursé : http://ameli-maj.example
+spam,"Impots.gouv : un remboursement de 214,50 EUR est disponible. Cliquez ici pour le recevoir : http://impots-remb.example"
+spam,Votre compte CPF expire. Utilisez vos 1500 EUR de formation avant demain : http://cpf-droits.example
+spam,Banque : activité suspecte détectée sur votre compte. Confirmez votre identité immédiatement : http://banque-secure.example
+spam,FÉLICITATIONS ! Vous avez gagné un iPhone. Réclamez votre cadeau avant minuit : http://gagnant-promo.example
+spam,"Votre colis DHL est bloqué en douane. Payez les frais de 2,50 EUR : http://dhl-douane.example"
+spam,Dernier avis : votre amende n'est pas réglée. Payez maintenant pour éviter une majoration : http://amende-paiement.example
+spam,Votre abonnement Netflix a été suspendu. Mettez à jour votre moyen de paiement : http://netflix-facturation.example
+spam,Compte bancaire bloqué. Débloquez-le en saisissant votre code confidentiel : http://banque-deblocage.example
+spam,Vous avez 1 message vocal en attente. Écoutez-le ici : http://messagerie-vocale.example
+spam,Urgent : votre mot de passe expire dans 24h. Changez-le maintenant : http://mot-de-passe-maj.example
+spam,"Gagnez 500 EUR par jour depuis chez vous, sans diplôme ! Répondez OUI pour commencer"
+spam,Prêt immédiat jusqu'à 5000 EUR sans justificatif. Réponse en 5 minutes : http://pret-rapide.example
+spam,Votre livraison Chronopost est en attente. Confirmez votre adresse : http://chrono-adresse.example
+spam,Assurance Maladie : vous avez droit à un remboursement de 98 EUR. Faites votre demande : http://remb-sante.example
+spam,PayPal : votre compte est limité. Vérifiez vos informations pour le réactiver : http://paypal-verif.example
+spam,Bravo ! Vous êtes le 1000e visiteur. Retirez votre bon d'achat de 250 EUR : http://bon-achat.example
+spam,Votre véhicule a été flashé. Réglez l'amende de 35 EUR sous 48h : http://radar-paiement.example
+spam,ANTAI : paiement en attente pour une infraction. Évitez une majoration : http://antai-pay.example
+spam,Votre carte bancaire a été bloquée par sécurité. Appelez le [NUMERO] immédiatement
+spam,"Offre exclusive : 80 % de réduction sur les montres de luxe, valable aujourd'hui seulement : http://montres-promo.example"
+spam,Votre compte Instagram sera supprimé. Confirmez votre identité pour le conserver : http://insta-confirm.example
+spam,"Coucou maman, j'ai changé de numéro. Peux-tu m'envoyer 300 EUR tout de suite ? Je t'expliquerai."
+spam,"Votre colis La Poste est en attente de paiement des frais de douane de 3,20 EUR : http://laposte-frais.example"
+spam,Gagnez un smartphone gratuit : répondez à notre sondage de 2 minutes : http://sondage-cadeau.example
+spam,Action requise : votre compte Microsoft a été piraté. Sécurisez-le maintenant : http://microsoft-secu.example
+spam,"Cher client, votre facture d'électricité de 189 EUR est impayée. Régularisez pour éviter la coupure : http://facture-energie.example"
+spam,Vous avez été sélectionné pour recevoir une carte cadeau de 500 EUR. Cliquez ici : http://carte-cadeau.example
+spam,"Doublez votre investissement en 24h, gains garantis. Rejoignez-nous : http://crypto-gains.example"
+normal,On se retrouve à 19h devant le cinéma ?
+normal,Tu peux m'appeler quand tu as fini ta réunion ?
+normal,N'oublie pas d'acheter du pain et du lait en rentrant.
+normal,"Merci pour ton aide hier, c'était vraiment sympa !"
+normal,Le cours de demain est décalé à 10h en salle B12.
+normal,"Je suis en route, j'arrive dans 10 minutes."
+normal,Tu as le corrigé de l'exercice 3 du TD ?
+normal,Joyeux anniversaire ! On fête ça samedi soir chez moi ?
+normal,"Rendez-vous chez le dentiste confirmé demain à 14h30. Cordialement, le cabinet."
+normal,"Salut, tu viens au sport ce soir ?"
+normal,"Le facteur a laissé le colis chez ta voisine, tu peux passer le prendre."
+normal,On mange où ce midi ? J'hésite entre le kebab et la pizzeria.
+normal,Peux-tu m'envoyer le rapport avant jeudi s'il te plaît ?
+normal,"Bien reçu, je regarde ça cet après-midi et je te redis."
+normal,"Papa, je rentre pour les vacances le 20 décembre. Tu peux venir me chercher à la gare ?"
+normal,La réunion de projet est reportée à lundi 9h.
+normal,"Désolé, j'ai raté ton appel. Je te rappelle dans une heure."
+normal,Tu as vu le match hier soir ? Quelle fin de partie !
+normal,Je t'ai envoyé les photos de la randonnée par mail.
+normal,N'oublie pas que le loyer est à payer avant le 5 du mois.
+normal,"Bonjour, votre rendez-vous du 25 novembre à 16h est bien confirmé. À bientôt."
+normal,"Le prof a mis les notes en ligne, tu as eu combien ?"
+normal,"Je finis à 18h, on peut se voir après si tu veux."
+normal,Tu peux me prêter ton chargeur demain ? Le mien est mort.
+normal,"Bonne chance pour ton examen demain, tu vas assurer !"
+normal,"J'ai réservé la table pour 20h, on est 4."
+normal,"Ma mère a préparé un gâteau, passe en prendre un morceau."
+normal,Le groupe de projet se retrouve à la bibliothèque à 15h.
+normal,"Merci pour l'invitation, je serai là avec plaisir."
+normal,"Mon train a du retard, je serai là vers 21h."
+spam,URGENT : Votre compte bancaire sera suspendu. Cliquez ici pour confirmer vos informations.
+spam,Félicitations ! Vous avez gagné un iPhone 16. Réclamez votre cadeau immédiatement.
+spam,Your package is waiting for delivery. Pay the 2.99€ shipping fee here.
+spam,Your bank account has been temporarily blocked. Verify your identity now.
+spam,ALERTE : Un paiement de 450 euros a été détecté. Cliquez pour annuler cette transaction.
+spam,Vous avez été sélectionné pour recevoir un remboursement de 320€. Confirmez vos coordonnées.
+spam,Your Netflix subscription has expired. Update your payment details to avoid interruption.
+spam,Dernier avertissement : votre amende reste impayée. Payez maintenant pour éviter des pénalités.
+spam,You've won a free vacation! Claim your prize before midnight.
+spam,La livraison de votre colis a échoué. Reprogrammez votre livraison en cliquant sur ce lien.
+spam,Your PayPal account is restricted. Click below to restore access.
+spam,Attention : votre carte Vitale doit être renouvelée. Remplissez le formulaire immédiatement.
+spam,Vous avez reçu un virement de 2 000 euros. Cliquez ici pour récupérer votre argent.
+spam,Your computer is infected! Call this number immediately to protect your data.
+spam,Offre exceptionnelle : gagnez 500€ en répondant à ce questionnaire.
+spam,Your electricity bill is overdue. Pay immediately to prevent disconnection.
+spam,Le service des impôts vous informe qu'un remboursement vous attend. Cliquez ici.
+spam,Your parcel could not be delivered. Confirm your address using this link.
+spam,Votre abonnement sera renouvelé automatiquement. Cliquez ici pour annuler et éviter les frais.
+spam,"CONGRATULATIONS! You have been chosen to receive a $1,000 gift card."
+spam,Une activité suspecte a été détectée sur votre compte. Confirmez votre mot de passe.
+spam,Your account will be deleted today unless you verify your information.
+spam,Vous êtes éligible à une aide financière de 800€. Faites votre demande maintenant.
+spam,Final notice: Your tax refund is ready. Submit your bank details to receive it.
+spam,Un colis est bloqué en douane. Payez les frais supplémentaires pour le recevoir.
+spam,Your iCloud storage is full. Click here to prevent data loss.
+spam,Vous avez gagné un cadeau surprise. Répondez OUI pour le recevoir.
+spam,Your credit card has been charged. Click here if you did not authorize this payment.
+spam,ALERTE SÉCURITÉ : Connectez-vous immédiatement pour éviter le blocage de votre compte.
+spam,Make money from home! Earn 500 dollars every day with no experience.
+spam,Votre compte CPF contient des droits disponibles. Inscrivez-vous rapidement pour les utiliser.
+normal,Votre rendez-vous du 3 décembre à 10h est confirmé.
+spam,"Coucou, regarde cette photo de mon nouveau chien : http://photo-chien.example"
+normal,"Bonjour, votre rendez-vous chez le docteur Dupont est confirmé le 3 décembre à 10h30. Merci de prévenir en cas d'empêchement."
+normal,Votre code de vérification est 482913. Ne le communiquez à personne.
+normal,Votre colis a été déposé dans votre point relais [ADRESSE]. Il sera disponible pendant 8 jours.
+normal,"Bonjour, votre facture de téléphone du mois de novembre est disponible dans votre espace client."
+normal,Rappel : votre cours de demain à 8h est maintenu en amphi B.
+normal,"Regarde cette vidéo, elle est trop drôle : https://www.youtube.com/watch?v=exemple"
+normal,"Je te dois 15 euros pour le resto, je te les vire ce soir."
+normal,"Bonjour, votre rendez-vous chez le coiffeur est prévu jeudi à 17h. À bientôt !"
+normal,"Ton virement de 40 euros a bien été reçu, merci !"
+normal,Votre réservation pour 2 personnes ce samedi à 20h est confirmée. Restaurant [NOM].
+normal,Votre ordonnance est prête à la pharmacie. Elle sera conservée 10 jours.
+normal,"Hello, j'ai trouvé l'article dont je te parlais : https://www.lemonde.fr/exemple"
+normal,Votre train de 7h42 pour [VILLE] part voie 5. Bon voyage !
+normal,"Bonjour, nous vous confirmons la réception de votre dossier de candidature. Nous reviendrons vers vous sous 15 jours."
+normal,"Ton colis est arrivé chez le gardien, passe le chercher avant 19h."
+normal,Votre séance de sport de mercredi à 18h est réservée. Pensez à apporter votre serviette.
+normal,Peux-tu me renvoyer l'adresse de la soirée ? Je ne la retrouve plus.
+normal,Votre abonnement de transport sera renouvelé le 1er décembre. Aucune action n'est nécessaire.
+normal,Le plombier passera demain entre 9h et 12h. Merci d'être présent.
+normal,"Bonjour, le résultat de vos analyses est disponible au laboratoire, vous pouvez passer le récupérer."
+normal,"Salut, voici le lien du document partagé pour le projet : https://docs.example/projet"
+normal,Votre commande est expédiée et arrivera mardi. Le numéro de suivi est disponible dans votre compte.
+normal,"Il y a 30 euros de plus que prévu sur la facture, tu peux regarder ?"
+normal,Rappel : l'inscription aux examens se termine vendredi à midi sur l'espace étudiant.
+normal,"Ton code pour entrer dans l'immeuble est 4821B, il faut sonner ensuite."
+normal,"Mon propriétaire m'a demandé 650 euros pour le dépôt, c'est normal tu penses ?"
+normal,"Votre véhicule est prêt, vous pouvez venir le récupérer au garage jusqu'à 18h."
+normal,"Bonjour, votre dentiste vous rappelle votre rendez-vous de lundi à 9h. Répondez OUI pour confirmer."
+normal,"Maman, j'ai bien reçu ton colis, merci ! Je t'appelle ce soir."
+normal,L'entretien est fixé à mercredi 14h dans nos locaux au [ADRESSE]. Merci de confirmer votre présence.
+spam,"Coucou, c'est bien toi sur cette photo ? Regarde : http://photo-vue.example"
+spam,"Bonjour, je suis votre conseiller. Rappelez-moi vite au [NUMERO], il y a un problème avec votre compte."
+spam,"Salut, j'ai perdu mon téléphone, voici mon nouveau numéro. Tu peux m'avancer 200 euros ? Je te rembourse demain."
+spam,Votre colis est arrivé. Confirmez votre adresse de livraison avant ce soir pour éviter son retour : http://livraison-adresse.example
+spam,"Bonjour, votre dossier de remboursement est validé. Merci de renseigner votre IBAN pour recevoir 312 euros."
+spam,"Quelqu'un a essayé de se connecter à votre compte. Si ce n'est pas vous, confirmez ici : http://connexion-alerte.example"
+spam,"Bonjour, je vous contacte pour une offre d'emploi à domicile bien payée. Répondez OUI pour recevoir les détails."
+spam,Votre numéro a été tiré au sort. Envoyez vos coordonnées pour recevoir votre gain de 1000 euros.
+spam,"Papa, mon compte est bloqué, tu peux payer ce petit montant pour moi ? Je t'envoie le lien : http://paiement-urgent.example"
+spam,Votre mutuelle est sur le point d'expirer. Renouvelez-la sans frais en cliquant ici : http://mutuelle-renouv.example
